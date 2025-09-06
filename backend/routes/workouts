@@ -1,0 +1,18 @@
+const express = require('express')
+const {
+  getWorkouts,
+  getWorkout,
+  createWorkout,
+  deleteWorkout,
+  updateWorkout
+} = require("../controller/workcontroller");  // exact casing
+const router = express.Router(); 
+
+
+router.get("/", getWorkouts);          // Get all workouts
+router.get("/:id", getWorkout);        // Get single workout
+router.post("/", createWorkout);       // Create new workout
+router.delete("/:id", deleteWorkout);  // Delete workout
+router.patch("/:id", updateWorkout);     // Update workout
+
+module.exports = router;
