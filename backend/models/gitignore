@@ -1,0 +1,23 @@
+# Node modules (huge, can be installed via npm)
+node_modules/
+
+# Environment variables (sensitive info)
+.env
+
+# Logs
+logs/
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# OS-specific files
+.DS_Store
+Thumbs.db
+
+# Build folders (optional)
+frontend/build/
+backend/dist/
+
+# IDE settings (optional)
+.vscode/
